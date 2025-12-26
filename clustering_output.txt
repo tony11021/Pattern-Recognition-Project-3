@@ -1,0 +1,520 @@
+
+================================================================================
+PATTERN RECOGNITION HW3 - CLUSTERING EXPERIMENTS
+================================================================================
+
+
+################################################################################
+DATASET: IRIS
+################################################################################
+
+Loading dataset: iris
+  Shape: (149, 4), Classes: 3
+
+============================================================
+K-Means Experiments on iris
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.579, ARI: 0.563
+
+  Testing K-Means with k=3...
+    Silhouette: 0.457, ARI: 0.615
+
+  Testing K-Means with k=4...
+    Silhouette: 0.389, ARI: 0.470
+
+  Testing K-Means with k=5...
+    Silhouette: 0.351, ARI: 0.415
+
+  Testing K-Means with k=6...
+    Silhouette: 0.345, ARI: 0.375
+
+  Testing K-Means with k=8...
+    Silhouette: 0.348, ARI: 0.398
+  Saved elbow curve to clustering_results/visualizations/iris/kmeans_elbow.png
+
+  Final K-Means with k=2...
+
+============================================================
+Hierarchical Clustering on iris
+============================================================
+
+  Testing Hierarchical with linkage=single...
+    Silhouette: 0.501, ARI: 0.553
+
+  Testing Hierarchical with linkage=complete...
+    Silhouette: 0.446, ARI: 0.567
+
+  Testing Hierarchical with linkage=average...
+    Silhouette: 0.477, ARI: 0.557
+
+  Testing Hierarchical with linkage=ward...
+    Silhouette: 0.443, ARI: 0.611
+
+============================================================
+DBSCAN on iris
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 3, Noise points: 120
+    Silhouette: 0.629, ARI: 0.372
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 2, Noise points: 35
+    Silhouette: 0.652, ARI: 0.619
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 2, Noise points: 8
+    Silhouette: 0.609, ARI: 0.568
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 2, Noise points: 3
+    Silhouette: 0.592, ARI: 0.563
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 2, Noise points: 0
+    Silhouette: 0.579, ARI: 0.563
+
+============================================================
+Gaussian Mixture Model on iris
+============================================================
+
+  Testing GMM with covariance_type=full...
+    BIC: 851.80, AIC: 719.63, Silhouette: 0.408
+
+  Testing GMM with covariance_type=tied...
+    BIC: 929.67, AIC: 857.58, Silhouette: 0.468
+
+  Testing GMM with covariance_type=diag...
+    BIC: 1038.47, AIC: 960.37, Silhouette: 0.389
+
+  Testing GMM with covariance_type=spherical...
+    BIC: 1240.07, AIC: 1189.00, Silhouette: 0.466
+
+============================================================
+Spectral Clustering on iris
+============================================================
+
+  Testing Spectral Clustering with n_clusters=3...
+    Silhouette: 0.460, ARI: 0.640
+
+
+################################################################################
+DATASET: WINE
+################################################################################
+
+Loading dataset: wine
+  Shape: (178, 13), Classes: 3
+
+============================================================
+K-Means Experiments on wine
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.259, ARI: 0.374
+
+  Testing K-Means with k=3...
+    Silhouette: 0.285, ARI: 0.897
+
+  Testing K-Means with k=4...
+    Silhouette: 0.260, ARI: 0.765
+
+  Testing K-Means with k=5...
+    Silhouette: 0.202, ARI: 0.599
+
+  Testing K-Means with k=6...
+    Silhouette: 0.237, ARI: 0.639
+
+  Testing K-Means with k=8...
+    Silhouette: 0.157, ARI: 0.415
+  Saved elbow curve to clustering_results/visualizations/wine/kmeans_elbow.png
+
+  Final K-Means with k=3...
+
+============================================================
+Hierarchical Clustering on wine
+============================================================
+
+  Testing Hierarchical with linkage=single...
+    Silhouette: 0.183, ARI: -0.007
+
+  Testing Hierarchical with linkage=complete...
+    Silhouette: 0.204, ARI: 0.577
+
+  Testing Hierarchical with linkage=average...
+    Silhouette: 0.158, ARI: -0.005
+
+  Testing Hierarchical with linkage=ward...
+    Silhouette: 0.277, ARI: 0.790
+
+============================================================
+DBSCAN on wine
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 0, Noise points: 178
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 0, Noise points: 178
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 0, Noise points: 178
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 0, Noise points: 178
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 0, Noise points: 178
+    Skipping (insufficient clusters)
+
+============================================================
+Gaussian Mixture Model on wine
+============================================================
+
+  Testing GMM with covariance_type=full...
+    BIC: 5842.33, AIC: 4843.25, Silhouette: 0.285
+
+  Testing GMM with covariance_type=tied...
+    BIC: 5572.57, AIC: 5152.57, Silhouette: 0.284
+
+  Testing GMM with covariance_type=diag...
+    BIC: 5556.83, AIC: 5302.29, Silhouette: 0.281
+
+  Testing GMM with covariance_type=spherical...
+    BIC: 5708.77, AIC: 5568.77, Silhouette: 0.272
+
+============================================================
+Spectral Clustering on wine
+============================================================
+
+  Testing Spectral Clustering with n_clusters=3...
+    Silhouette: 0.249, ARI: 0.445
+
+
+################################################################################
+SYNTHETIC DATASETS
+################################################################################
+
+
+################################################################################
+SYNTHETIC DATASET: BLOBS_2D
+################################################################################
+  Shape: (300, 2), Clusters: 3
+
+============================================================
+K-Means Experiments on synthetic_blobs_2d
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.705, ARI: 0.570
+
+  Testing K-Means with k=3...
+    Silhouette: 0.848, ARI: 1.000
+
+  Testing K-Means with k=4...
+    Silhouette: 0.664, ARI: 0.879
+
+  Testing K-Means with k=5...
+    Silhouette: 0.490, ARI: 0.727
+
+  Testing K-Means with k=6...
+    Silhouette: 0.517, ARI: 0.684
+
+  Testing K-Means with k=8...
+    Silhouette: 0.363, ARI: 0.468
+  Saved elbow curve to clustering_results/visualizations/synthetic_blobs_2d/kmeans_elbow.png
+
+  Final K-Means with k=3...
+
+============================================================
+Spectral Clustering on synthetic_blobs_2d
+============================================================
+
+  Testing Spectral Clustering with n_clusters=3...
+    Silhouette: 0.848, ARI: 1.000
+
+============================================================
+DBSCAN on synthetic_blobs_2d
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 11, Noise points: 172
+    Silhouette: 0.653, ARI: 0.441
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 5, Noise points: 52
+    Silhouette: 0.475, ARI: 0.940
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 3, Noise points: 20
+    Silhouette: 0.862, ARI: 1.000
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 3, Noise points: 5
+    Silhouette: 0.854, ARI: 1.000
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 3, Noise points: 1
+    Silhouette: 0.850, ARI: 1.000
+
+
+################################################################################
+SYNTHETIC DATASET: BLOBS_3D
+################################################################################
+  Shape: (300, 3), Clusters: 4
+
+============================================================
+K-Means Experiments on synthetic_blobs_3d
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.653, ARI: 0.497
+
+  Testing K-Means with k=3...
+    Silhouette: 0.815, ARI: 0.712
+
+  Testing K-Means with k=4...
+    Silhouette: 0.780, ARI: 1.000
+
+  Testing K-Means with k=5...
+    Silhouette: 0.664, ARI: 0.915
+
+  Testing K-Means with k=6...
+    Silhouette: 0.507, ARI: 0.817
+
+  Testing K-Means with k=8...
+    Silhouette: 0.248, ARI: 0.600
+  Saved elbow curve to clustering_results/visualizations/synthetic_blobs_3d/kmeans_elbow.png
+
+  Final K-Means with k=3...
+
+============================================================
+Spectral Clustering on synthetic_blobs_3d
+============================================================
+
+  Testing Spectral Clustering with n_clusters=4...
+    Silhouette: 0.780, ARI: 1.000
+
+============================================================
+DBSCAN on synthetic_blobs_3d
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 0, Noise points: 300
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 5, Noise points: 270
+    Silhouette: 0.833, ARI: 0.793
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 9, Noise points: 168
+    Silhouette: 0.459, ARI: 0.690
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 5, Noise points: 46
+    Silhouette: 0.673, ARI: 0.977
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 4, Noise points: 2
+    Silhouette: 0.782, ARI: 1.000
+
+
+################################################################################
+SYNTHETIC DATASET: MOONS
+################################################################################
+  Shape: (300, 2), Clusters: 2
+
+============================================================
+K-Means Experiments on synthetic_moons
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.479, ARI: 0.254
+
+  Testing K-Means with k=3...
+    Silhouette: 0.425, ARI: 0.294
+
+  Testing K-Means with k=4...
+    Silhouette: 0.437, ARI: 0.246
+
+  Testing K-Means with k=5...
+    Silhouette: 0.452, ARI: 0.278
+
+  Testing K-Means with k=6...
+    Silhouette: 0.477, ARI: 0.267
+
+  Testing K-Means with k=8...
+    Silhouette: 0.476, ARI: 0.240
+  Saved elbow curve to clustering_results/visualizations/synthetic_moons/kmeans_elbow.png
+
+  Final K-Means with k=2...
+
+============================================================
+Spectral Clustering on synthetic_moons
+============================================================
+
+  Testing Spectral Clustering with n_clusters=2...
+    Silhouette: 0.481, ARI: 0.289
+
+============================================================
+DBSCAN on synthetic_moons
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+
+################################################################################
+SYNTHETIC DATASET: CIRCLES
+################################################################################
+  Shape: (300, 2), Clusters: 2
+
+============================================================
+K-Means Experiments on synthetic_circles
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.353, ARI: -0.003
+
+  Testing K-Means with k=3...
+    Silhouette: 0.392, ARI: -0.004
+
+  Testing K-Means with k=4...
+    Silhouette: 0.376, ARI: -0.004
+
+  Testing K-Means with k=5...
+    Silhouette: 0.357, ARI: -0.005
+
+  Testing K-Means with k=6...
+    Silhouette: 0.331, ARI: -0.004
+
+  Testing K-Means with k=8...
+    Silhouette: 0.380, ARI: 0.106
+  Saved elbow curve to clustering_results/visualizations/synthetic_circles/kmeans_elbow.png
+
+  Final K-Means with k=3...
+
+============================================================
+Spectral Clustering on synthetic_circles
+============================================================
+
+  Testing Spectral Clustering with n_clusters=2...
+    Silhouette: 0.354, ARI: -0.003
+
+============================================================
+DBSCAN on synthetic_circles
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 1, Noise points: 0
+    Skipping (insufficient clusters)
+
+
+################################################################################
+SYNTHETIC DATASET: ANISOTROPIC
+################################################################################
+  Shape: (300, 2), Clusters: 3
+
+============================================================
+K-Means Experiments on synthetic_anisotropic
+============================================================
+
+  Testing K-Means with k=2...
+    Silhouette: 0.814, ARI: 0.570
+
+  Testing K-Means with k=3...
+    Silhouette: 0.702, ARI: 1.000
+
+  Testing K-Means with k=4...
+    Silhouette: 0.678, ARI: 0.875
+
+  Testing K-Means with k=5...
+    Silhouette: 0.662, ARI: 0.732
+
+  Testing K-Means with k=6...
+    Silhouette: 0.553, ARI: 0.576
+
+  Testing K-Means with k=8...
+    Silhouette: 0.531, ARI: 0.494
+  Saved elbow curve to clustering_results/visualizations/synthetic_anisotropic/kmeans_elbow.png
+
+  Final K-Means with k=2...
+
+============================================================
+Spectral Clustering on synthetic_anisotropic
+============================================================
+
+  Testing Spectral Clustering with n_clusters=3...
+    Silhouette: 0.702, ARI: 1.000
+
+============================================================
+DBSCAN on synthetic_anisotropic
+============================================================
+
+  Testing DBSCAN with eps=0.3...
+    Clusters found: 4, Noise points: 31
+    Silhouette: 0.720, ARI: 0.974
+
+  Testing DBSCAN with eps=0.5...
+    Clusters found: 3, Noise points: 19
+    Silhouette: 0.738, ARI: 1.000
+
+  Testing DBSCAN with eps=0.7...
+    Clusters found: 3, Noise points: 6
+    Silhouette: 0.720, ARI: 1.000
+
+  Testing DBSCAN with eps=1.0...
+    Clusters found: 3, Noise points: 0
+    Silhouette: 0.702, ARI: 1.000
+
+  Testing DBSCAN with eps=1.5...
+    Clusters found: 3, Noise points: 0
+    Silhouette: 0.702, ARI: 1.000
+
+Results summary saved to: clustering_results/clustering_summary.txt
+
+================================================================================
+ALL EXPERIMENTS COMPLETED!
+Visualizations saved to: clustering_results/visualizations
+Metrics saved to: clustering_results/metrics
+================================================================================
+
